@@ -1,0 +1,43 @@
+TIENDA ESCOLAR
+
+Descripción
+
+Programa de consola desarrollado en C# para administrar productos de una tienda escolar.
+
+Funcionalidades
+
+Registrar tres productos.
+
+Consultar información.
+
+Validar nombre, precio y existencia.
+
+Realizar ventas.
+
+Reabastecer productos.
+
+Conceptos utilizados
+
+Clases y objetos.
+
+Encapsulamiento.
+
+Propiedades get y set.
+
+Constructores y métodos.
+
+if, while, for y switch.
+
+Herramientas
+
+C#
+
+Visual Studio
+
+Autor
+
+Frander
+
+Evidencias
+
+Capturas del funcionamiento del programa y sus validaciones.
